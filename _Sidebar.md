@@ -1,1 +1,2 @@
-[BigLinux Blog](https://biglinux.blogspot.com/2009/07/bigbashview-em-busca-da-revolucao.html)
+[BigBashView section on BigLinux Blogspot](https://biglinux.blogspot.com/2009/07/bigbashview-em-busca-da-revolucao.html)
+[Legacy page on Google Code](https://code.google.com/archive/p/bigbashview/wikis/Documentation.wiki)
