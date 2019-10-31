@@ -1,6 +1,3 @@
-Creating Forms 
----------
-
 After creating a form, set it on the action to send to server to execute the script. for example:
 
 ```html
