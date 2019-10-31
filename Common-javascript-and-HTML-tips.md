@@ -1,6 +1,3 @@
-Common javascript and HTML tips 
----------
-
 Some html and javascript window manipulations will work on `BigBashView` windows.
 
 || on HTML/Javascript || behavior on `BigBashView` Window ||
