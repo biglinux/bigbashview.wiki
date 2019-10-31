@@ -1,6 +1,3 @@
-Usage
------
-
 to run `BigBashView`, you must execute the bigbashview.py script.
 There are serveral command line arguments that can be used as following:
 ```bash
