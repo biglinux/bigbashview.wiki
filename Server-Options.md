@@ -1,6 +1,3 @@
-Server Options 
----------
-
 As you saw above, to execute the *hello.sh* script, we used *execute$*
 
 This syntax works like this:
