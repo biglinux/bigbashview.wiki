@@ -1,6 +1,3 @@
-Basic usage
------------
-
 To create a hello world window, just call `BigBashView` as follows:
 ```bash
 $ ./bigbashview.py 'execute$echo Hello World!'
