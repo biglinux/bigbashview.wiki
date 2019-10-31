@@ -1,6 +1,3 @@
-Installing `BigBashView` 3
---------------------------
-
 `BigBashView` 3 is not installable, you just need to download and extract the package.
 
 To use it, you need:
