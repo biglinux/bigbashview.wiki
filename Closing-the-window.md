@@ -1,6 +1,3 @@
-Closing the window
-------------------
-
 As you can see [http://code.google.com/p/bigbashview/issues/detail?id=2 here], there are some issues related to javascript window.close when the window has navigated.
 
 To workaround this, you can tell server to shutdown the application, calling the *close* option like this:
